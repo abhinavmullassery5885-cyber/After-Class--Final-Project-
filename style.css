@@ -46,3 +46,57 @@ body {
     font-size: 12px;
     color: grey;
 }
+
+.social-section {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #fff3ed;
+}
+
+.social-section h2 {
+    color: coral;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.social-section p {
+    color: #555555;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: white;
+    background-color: coral;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    background-color: #e65c50;
+}
+
+footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 8px;
+    font-size: 14px;
+}
